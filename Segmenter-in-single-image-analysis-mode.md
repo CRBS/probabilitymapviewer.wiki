@@ -45,4 +45,4 @@ java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage tiles/
 
 ### Step 5) View Segmenter in browser
 
-Launch browser and go to: http://localhost:8080 
+Launch browser and go to: [http://localhost:8080][http://localhost:8080]
