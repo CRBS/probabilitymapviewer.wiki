@@ -6,10 +6,9 @@ The instructions below utilize an example EM image that can be found [here](imag
 
 ### Step 1) Install [MATLAB compiled runtime][matlabruntime]
 
-Go to [MATLAB compiled runtime page][matlabruntime] and download **R2013a (8.1) for your operating system. (Circled in red for **Linux**)
+Go to [MATLAB compiled runtime page][matlabruntime] and download **R2013a (8.1)** for your operating system. (Circled in red for **Linux**)
 
 ![MCR download page](images/mcrdownloadpage.png)
-
 
 On **Linux**, assuming user has **sudo** rights and matlab does **not** change the download url, this should run the installer:
 
