@@ -29,7 +29,7 @@ v2.3
 
 **Update version of Segmenter**
 
-Run **mvn versions:set** and when prompted set new version (basically what will be the tag name minus the **v** prefix**)
+Run **mvn versions:set** and when prompted set new version (basically what will be the tag name minus the **v** prefix)
 
 ```Bash
 mvn versions:set
