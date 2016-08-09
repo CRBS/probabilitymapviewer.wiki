@@ -7,7 +7,7 @@
 Before deploy verify code is working by invoking:
 
 ```Bash
-mvn test
+mvn clean test install
 ```
 All tests should pass
 
