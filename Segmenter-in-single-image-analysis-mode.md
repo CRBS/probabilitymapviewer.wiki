@@ -1,10 +1,30 @@
+[imagemagick]: http://www.imagemagick.org/
+[matlabruntime]: http://www.mathworks.com/products/compiler/mcr/
 This page provides instructions on running Segmenter in single image analysis mode which just performs segmentation on a single tiled image.
 
 The instructions below utilize an example EM image that can be found [here](images/example.png)
 
-### Step 1) Tile image
+### Step 1) Install [MATLAB compiled runtime][matlabruntime]
 
-The first step is to first tile the input image.
+Go to [MATLAB compiled runtime page][matlabruntime] and download **R2013a (8.1) for your operating system
+
+![MCR download page](images/mcrdownloadpage.png)
+
+Or try the command line route by running this command assuming you are on Linux 
+(may not work, if MATLAB changes the url):
+
+```Bash
+wget http://www.mathworks.com/supportfiles/MCR_Runtime/R2013a/MCR_R2013a_glnxa64_installer.zip
+unzip MCR_R2013a_glnxa64_installer.zip -d mcr
+cd mcr
+sudo ./install
+```
+
+### Step 2) Download Segmenter
+
+### Step 3) Tile image
+
+This step downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command
 
 ```Bash
 wget https://github.com/CRBS/segmenter/wiki/images/example.png
