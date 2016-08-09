@@ -21,6 +21,10 @@ sudo ./install
 
 ### Step 2) Download Segmenter
 
+```Bash
+wget https://github.com/CRBS/segmenter/releases/download/v2.4.0/segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar
+```
+
 ### Step 3) Tile image
 
 This step downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command
@@ -34,5 +38,5 @@ convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:pa
 ### Step 2) Launch Segmenter
 
 ```Bash
-java -jar segmenter.jar --inputimage tiles/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500
+java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage tiles/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500
 ```
