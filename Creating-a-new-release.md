@@ -82,14 +82,12 @@ git push origin v2.4.1-alpha
 
 The tag should be visible from github now.  If not something is wrong.
 
-# Create distributable binary
+# Create relase on github
 
+* Go to https://github.com/crbs/segmenter/releases
 
-```Bash
-mvn install
-```
-Under **target/** will be file the jar such as these:
+* **Draft** a new release setting the **tag** to the version just created off of the master branch. 
 
-```Bash
-segmenter-2.4.1-alpha-jar-with-dependencies.jar
-```
+* Attach **target/segmenter-<TAG NAME>-jar-with-dependencies.jar** file to the release and save changes
+
+* When satisified click **Publish Release**
