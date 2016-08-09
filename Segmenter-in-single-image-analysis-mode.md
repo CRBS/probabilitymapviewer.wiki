@@ -37,8 +37,12 @@ mkdir tiles
 convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:page.x/128]" +repage +adjoin "tiles/0-%[filename:tile].png"
 ```
 
-### Step 2) Launch Segmenter
+### Step 4) Launch Segmenter
 
 ```Bash
 java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage tiles/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500
 ```
+
+### Step 5) View Segmenter in browser
+
+Launch browser and go to: http://localhost:8080 
