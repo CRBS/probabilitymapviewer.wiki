@@ -1,0 +1,92 @@
+**NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
+
+### NOTE: Releases should be done from **master** branch. 
+
+# Testing
+
+Before deploy verify code is working by invoking:
+
+```Bash
+mvn test
+```
+All tests should pass
+
+
+# Committing code
+
+Before doing a release, the code must be assigned a new version, committed to github, and tagged in the github repo.  
+
+First run **git tag** to find the latest version.  Pick the next highest version number.  The tags in github start with **v** because versions cannot start with numeric value.  
+
+**git tag example:**
+
+```Bash
+$ git tag
+v2.4.0
+v2.3
+```
+
+
+
+```Bash
+mvn versions:set
+[INFO] Scanning for projects...
+[INFO]                                                                         
+[INFO] ------------------------------------------------------------------------
+[INFO] Building segmenter 2.4.1-RC
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --- versions-maven-plugin:2.3:set (default-cli) @ segmenter ---
+Enter the new version to set 2.4.1-RC: : 2.4.1-alpha
+[INFO] Searching for local aggregator root...
+[INFO] Local aggregation root: /home/churas/src/segmenter
+[INFO] Processing change of edu.ucsd.crbs.segmenter:segmenter:2.4.1-RC -> 2.4.1-alpha
+[INFO] Processing edu.ucsd.crbs.segmenter:segmenter
+[INFO]     Updating project edu.ucsd.crbs.segmenter:segmenter
+[INFO]         from version 2.4.1-RC to 2.4.1-alpha
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 28.678s
+[INFO] Finished at: Tue Aug 09 16:15:38 PDT 2016
+[INFO] Final Memory: 15M/605M
+[INFO] ------------------------------------------------------------------------
+```
+
+Commit the above changes and push to **master**:
+
+```Bash
+git commit -m 'message...' pom.xml
+git push origin master
+```
+
+# Tagging code
+
+Now tag source with version:
+
+```Bash
+git tag -a v2.4.1-alpha -m 'Information describing release'
+```
+
+Don't worry if you screw up you can add commit more changes, push those changes and then perform **git tag** adding -f flag for change the tag (Warning: don't do this if you have pushed the tag which is the next step)
+
+Push the tag to github:
+
+```Bash
+git push origin v2.4.1-alpha
+```
+
+The tag should be visible from github now.  If not something is wrong.
+
+# Create distributable binary
+
+
+```Bash
+mvn install
+```
+Under **target/** will be file the jar such as these:
+
+```Bash
+segmenter-2.4.1-alpha-jar-with-dependencies.jar
+```
