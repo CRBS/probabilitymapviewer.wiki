@@ -7,6 +7,7 @@ The instructions below utilize an example EM image that can be found [here](imag
 The first step is to first tile the input image.
 
 ```Bash
+wget https://github.com/CRBS/segmenter/wiki/images/example.png
 mkdir tiles
 convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:page.x/128]" +repage +adjoin "tiles/0-%[filename:tile].png"
 ```
