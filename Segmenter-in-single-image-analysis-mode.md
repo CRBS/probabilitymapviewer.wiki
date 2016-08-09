@@ -46,3 +46,17 @@ java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage tiles/
 ### Step 5) View Segmenter in browser
 
 Launch browser and go to: [http://localhost:8080](http://localhost:8080)
+which should bring a page that looks like the following:
+
+![initial page](images/initialscreen.png)
+
+Click on the layer icon (3 squares pancaked together in upper left corner) which can be seen in the image below:
+
+![base image](images/baseimage.png)
+
+Select the **Base image** radio button to display the tiled image as seen below:
+
+![image shown](images/imageshown.png)
+
+
+
