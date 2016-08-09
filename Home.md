@@ -16,9 +16,7 @@ viewable locally or remotely via a web browser.
 Segmentation can be performed by any external command line script or by 
 [Cascaded Hierarchical Model (CHM)][chm], which is bundled with this application.
 
-Tiling an image
-
-Segmenter in single image analysis mode
+[Segmenter in single image analysis mode](Segmenter-in-single-image-analysis-mode)
 
 Segmenter in collection mode
 
