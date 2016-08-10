@@ -56,6 +56,11 @@ Select the **Base image** radio button to display the tiled image as seen below:
 
 ![image shown](images/baseimage.png)
 
+Image should now be visible as seen below:
+
+![image shown](images/imageshown.png)
+
+
 ### Step 6) Add CHM segmentation
 
 On left side of display click on **Green** plus sign icon to add a CHM segmentation layer. Doing this will display a menu as seen below. Choose **mitochrondrion_D8_L2_S2** Pick a color and click **Add**
