@@ -1,0 +1,1 @@
+This page contains instructions on running Segmenter in collection mode.
