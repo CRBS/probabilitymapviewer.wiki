@@ -18,11 +18,7 @@ This page provides a tutorial on running Segmenter in single image analysis mode
 
 ### Step 2) Download Segmenter
 
-Visit: https://github.com/CRBS/segmenter/releases and download latest release of segmenter.  Instructions below are for **2.4.0**
-
-```Bash
-wget https://github.com/CRBS/segmenter/releases/download/v2.4.0/segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar
-```
+[Instructions can be found here](Download-Segmenter)
 
 ### Step 3) Tile image
 
