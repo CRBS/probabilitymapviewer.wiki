@@ -1,5 +1,6 @@
 [imagemagick]: http://www.imagemagick.org/
 [matlabruntime]: http://www.mathworks.com/products/compiler/mcr/
+[java]: https://www.oracle.com/java/index.html
 
 This page provides a tutorial on running Segmenter in single image analysis mode which just performs segmentation on a single tiled image.
 
