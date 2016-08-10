@@ -1,6 +1,7 @@
 [imagemagick]: http://www.imagemagick.org/
 [matlabruntime]: http://www.mathworks.com/products/compiler/mcr/
 [java]: https://www.oracle.com/java/index.html
+[wget]: https://en.wikipedia.org/wiki/Wget
 
 This page provides a tutorial on running Segmenter in single image analysis mode which just performs segmentation on a single tiled image.
 
@@ -11,6 +12,7 @@ This page provides a tutorial on running Segmenter in single image analysis mode
 * [Image Magick][imagemagick] command line programs (namely **convert**)
 * Internet connection
 * Web browser.  This tutorial was tested on Chrome 52 on linux.
+* [Wget][wget]
 
 ### Step 1) Install [MATLAB compiled runtime][matlabruntime]
 
