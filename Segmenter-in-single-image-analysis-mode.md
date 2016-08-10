@@ -77,3 +77,4 @@ The solid colored overlays are those to be analyzed.  After 10-20 seconds the se
 
 ![some segmentation](images/somesegmentation.png)
 
+To shutdown Segmenter click the **red** power icon in the browser or in the window the Segmenter jar was invoked hit **Ctrl** **c**
