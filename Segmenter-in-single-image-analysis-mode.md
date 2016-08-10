@@ -10,6 +10,8 @@ This page provides a tutorial on running Segmenter in single image analysis mode
 * [Java][java] 7+ **(jdk to build)**
 * [Image Magick][imagemagick] command line programs (namely **convert**)
 * Internet connection
+* Web browser.  This tutorial was tested on Chrome 52 on linux.
+* sudo to install [MATLAB compiled runtime][matlabruntime], but it can also be installed in a non super user directory
 
 ### Step 1) Install [MATLAB compiled runtime][matlabruntime]
 
