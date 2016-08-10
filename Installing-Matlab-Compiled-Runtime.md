@@ -15,4 +15,4 @@ cd mcr
 sudo ./install
 ```
 
-**NOTE:** sudo can be omitted if one wants to install [MATLAB compiled runtime page][matlabruntime] to a directory that does **NOT** require super user privileges.
+**NOTE:** sudo can be omitted if one wants to install [MATLAB compiled runtime page][matlabruntime] to a directory that does **NOT** require super user privileges.  If this is done the path for **--matlab** should be adjusted accordingly.
