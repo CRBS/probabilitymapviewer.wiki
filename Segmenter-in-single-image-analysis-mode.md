@@ -50,23 +50,19 @@ which should bring a page that looks like the following:
 
 ![initial page](images/initialscreen.png)
 
-### Step 6) Display tiled image in browser
-
-Click on the layer icon (3 squares pancaked together in upper left corner) which can be seen in the image below:
-
-![base image](images/baseimage.png)
+Click on the layer icon (3 squares pancaked together in upper left corner) which can be seen in the image above.
 
 Select the **Base image** radio button to display the tiled image as seen below:
 
-![image shown](images/imageshown.png)
+![image shown](images/baseimage.png)
 
-### Step 7) Add CHM segmentation
+### Step 6) Add CHM segmentation
 
 On left side of display click on **Green** plus sign icon to add a CHM segmentation layer. Doing this will display a menu as seen below. Choose **mitochrondrion_D8_L2_S2** Pick a color and click **Add**
 
 ![add model](images/addmodel.png)
 
-### Step 8) Display CHM segmentation
+### Step 7) Display CHM segmentation
 
 Click on layer icon again and click the checkbox for the newly added layer **mitochrondion_D8_L2_S2** this should add the overlay as seen below:
 
@@ -75,6 +71,4 @@ Click on layer icon again and click the checkbox for the newly added layer **mit
 The solid colored overlays are those to be analyzed.  After 10-20 seconds the segmentations will replace the solid colored overlays with segmentations as seen below:
 
 ![some segmentation](images/somesegmentation.png)
-
-It takes 10-20 seconds, but the 
 
