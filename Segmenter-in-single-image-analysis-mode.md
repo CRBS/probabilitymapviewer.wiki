@@ -1,8 +1,14 @@
 [imagemagick]: http://www.imagemagick.org/
 [matlabruntime]: http://www.mathworks.com/products/compiler/mcr/
-This page provides instructions on running Segmenter in single image analysis mode which just performs segmentation on a single tiled image.
 
-The instructions below utilize an example EM image that can be found [here](images/example.png)
+This page provides a tutorial on running Segmenter in single image analysis mode which just performs segmentation on a single tiled image.
+
+### Requirements to run this tutorial
+
+* Centos 6+, Ubuntu 12+, and most other linux distributions should work
+* [Java][java] 7+ **(jdk to build)**
+* [Image Magick][imagemagick] command line programs (namely **convert**)
+* Internet connection
 
 ### Step 1) Install [MATLAB compiled runtime][matlabruntime]
 
