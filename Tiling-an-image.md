@@ -1,6 +1,6 @@
 [imagemagick]: http://www.imagemagick.org/
 
-Segmenter expects an image to be broken into tiles. This page provides instructions on tiling an image using [ImageMagick][imagemagick] command line tool **convert**
+Segmenter expects an image to be broken into tiles when running in [Single image analysis mode](Segmenter-in-single-image-analysis-mode). This page provides instructions on tiling an image using [ImageMagick][imagemagick] command line tool **convert**
 
 
 Here is an example on how to tile an image named **foo.png** via **convert** command:
