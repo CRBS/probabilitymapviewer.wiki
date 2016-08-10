@@ -12,7 +12,9 @@ On **Linux**, assuming user has **sudo** rights and matlab does **not** change t
 wget http://www.mathworks.com/supportfiles/MCR_Runtime/R2013a/MCR_R2013a_glnxa64_installer.zip
 unzip MCR_R2013a_glnxa64_installer.zip -d mcr
 cd mcr
-sudo ./install
+# NOTE: To install MCR in default location of 
+# /usr/local/MATLAB will require root or super user privileges
+./install
 ```
 
-**NOTE:** sudo can be omitted if one wants to install [MATLAB compiled runtime page][matlabruntime] to a directory that does **NOT** require super user privileges.  If this is done the path for **--matlab** should be adjusted accordingly.
+**NOTE:** The installation path of MATLAB needs to be remembered and passed to Segmenter via the **--matlab** flag.
