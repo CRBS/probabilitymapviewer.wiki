@@ -33,8 +33,20 @@ sudo ./imod_4.7.15_RHEL6-64_CUDA6.0.csh -yes
 
 [Instructions can be found here](Download-Segmenter)
 
-### Step 4) Download example dm4 files
+### Step 4) Download and create example collection slice
+
+This step downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command.
+
+```Bash
+wget https://github.com/CRBS/segmenter/wiki/images/example.png
+mkdir -p collection/slice_000
+convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:page.x/128]" +repage +adjoin "collection/slice_000/0-%[filename:tile].png"
+```
 
 ### Step 5) Launch Segmenter
+
+```Bash
+java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage collection/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --expectedslices 1000 --collectiondelay 240 --collectionmode
+```
 
 ### Step 6) View Segmenter in browser
