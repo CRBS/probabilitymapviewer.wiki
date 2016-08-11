@@ -50,3 +50,7 @@ java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage collec
 ```
 
 ### Step 6) View Segmenter in browser
+
+Launch browser and go to: [http://localhost:8080](http://localhost:8080)
+which should bring a page that looks like the following:
+
