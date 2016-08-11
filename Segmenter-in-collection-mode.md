@@ -23,11 +23,7 @@ TODO: write download/install instructions
 
 ### Step 3) Download Segmenter
 
-Visit: https://github.com/CRBS/segmenter/releases and download latest release of segmenter.  Instructions below are for **2.4.0**
-
-```Bash
-wget https://github.com/CRBS/segmenter/releases/download/v2.4.0/segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar
-```
+[Instructions can be found here](Download-Segmenter)
 
 ### Step 4) Download example dm4 files
 
