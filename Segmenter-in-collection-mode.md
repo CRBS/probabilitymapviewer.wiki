@@ -40,6 +40,7 @@ This step downloads [example.png](images/example.png) and tiles it using [ImageM
 ```Bash
 wget https://github.com/CRBS/segmenter/wiki/images/example.png
 mkdir -p collection/slice_000
+echo "name=mycollection" > collection/readme.props
 convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:page.x/128]" +repage +adjoin "collection/slice_000/0-%[filename:tile].png"
 ```
 
