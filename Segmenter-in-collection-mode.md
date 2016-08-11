@@ -55,3 +55,4 @@ java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage collec
 Launch browser and go to: [http://localhost:8080](http://localhost:8080)
 which should bring a page that looks like the following:
 
+# TODO: NEED TO FINISH CAUSE RIGHT NOW SEGMENTER WILL DISPLAY WITH NO TRAINED MODELS
