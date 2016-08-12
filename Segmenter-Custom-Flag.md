@@ -20,7 +20,7 @@ Breakdown of each of these fields:
 
 * **binary** In case of [CHM][chm] segmentation this should be set to **chm** or **external** for external segmentation.
 
-### Adding [CHM][chm] trained model
+## Adding [CHM][chm] trained model
 
 A [CHM][chm] trained model is simply the output of running **CHM_train.sh** on training data to train the [CHM][chm] classifier and consists of a set of matlab files in a directory.  
 
@@ -31,7 +31,7 @@ A [CHM][chm] trained model is simply the output of running **CHM_train.sh** on t
 --custom /tmp/mito,Mitochondria,blue,chm
 ```
 
-### Adding external segmentation
+## Adding external segmentation
 
 Adding an external segmentation is easy.  Simply create a script that takes two arguments. The first argument will be the input **png** file corresponding to the tile to segment and the 2nd argument is the full path where the script should output a grayscale 8-bit png image of the same size as the input **png** file.  This output file should set pixel values to 0 for areas of no segmentation and 255 for areas to have displayed in the color overlay in the Segmenter browser.
 
