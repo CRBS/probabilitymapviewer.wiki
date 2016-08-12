@@ -17,7 +17,7 @@ Segmentation can be performed by any external command line script or by
 
 ### [Segmenter in single image analysis mode](Segmenter-in-single-image-analysis-mode)
 
-### Segmenter in collection mode
+### [Segmenter in collection mode](Segmenter-in-collection-mode)
 
 
 
