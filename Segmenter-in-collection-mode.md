@@ -49,7 +49,7 @@ tar -zxf mitod8l2s2.tar.gz
 ### Step 5) Launch Segmenter
 
 ```Bash
-java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage collection/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --expectedslices 1000 --collectiondelay 240 --collectionmode
+java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage collection/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --expectedslices 1000 --collectiondelay 240 --collectionmode --custom mitod8l2s2/,Mitochondria_D8,red,chm
 ```
 
 ### Step 6) View Segmenter in browser
