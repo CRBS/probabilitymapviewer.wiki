@@ -22,4 +22,10 @@ Breakdown of each of these fields:
 
 A [CHM][chm] trained model is simply the output of running **CHM_train.sh** on training data to train the [CHM][chm] classifier and consists of a set of matlab files in a directory.  
 
+Example:
+
+```Bash
+# assuming trained model is located in /tmp/mito
+--custom /tmp/mito,Mitochondria,blue,chm
+```
 
