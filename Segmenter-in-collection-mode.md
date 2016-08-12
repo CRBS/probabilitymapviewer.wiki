@@ -19,23 +19,11 @@ This page contains instructions on running Segmenter in collection mode.
 
 [Instructions can be found here](Installing-Matlab-Compiled-Runtime)
 
-### Step 2) Install [IMOD][imod]
-
-Download imod from: http://bio3d.colorado.edu/imod
-
-or via command line (Works for Linux only) and follow installation instructions:
-
-```Bash
-wget http://bio3d.colorado.edu/imod/AMD64-RHEL5/imod_4.7.15_RHEL6-64_CUDA6.0.csh
-chmod a+x imod_4.7.15_RHEL6-64_CUDA6.0.csh
-sudo ./imod_4.7.15_RHEL6-64_CUDA6.0.csh -yes
-```
-
-### Step 3) Download Segmenter
+### Step 2) Download Segmenter
 
 [Instructions can be found here](Download-Segmenter)
 
-### Step 4) Download and create example collection slice
+### Step 3) Download and create example collection slice
 
 This step does a two things, first it downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command. Second a trained CHM model is downloaded and extracted.  This later step is needed cause collection mode does not yet support adding CHM models from the web interface.  
 
@@ -48,7 +36,7 @@ wget https://github.com/CRBS/segmenter/wiki/data/mitod8l2s2.tar.gz
 tar -zxf mitod8l2s2.tar.gz
 ```
 
-### Step 5) Launch Segmenter
+### Step 4) Launch Segmenter
 
 ```Bash
 java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage collection/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --expectedslices 1000 --collectiondelay 240 --collectionmode --custom mitod8l2s2/,Mitochondria_D8,red,chm
@@ -75,9 +63,7 @@ with the highest **###**
 
 * **--cores** sets the number or CHM segmentation jobs that can run concurrently. For 128x128 tiles (default) each CHM job can take a few hundred megabytes of memory so setting the **--cores** should take into account available memory and cores.
 
-
-
-### Step 6) View Segmenter in browser
+### Step 5) View Segmenter in browser
 
 Launch browser and go to: [http://localhost:8080](http://localhost:8080)
 which should bring a page that looks like the following:
