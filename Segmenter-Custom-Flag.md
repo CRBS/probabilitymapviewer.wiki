@@ -44,8 +44,23 @@ mysegmenter.sh <input png tile file> <output segmentation png file>
 **Example Script**
 This example script uses [ImageMagick][imagemagick] to invert (dark areas become light) and then threshold the image. Segmenting the brightest areas of the image.
 
-```Bash
+**Example mysegmenter.sh script:**
 
+```Bash
+#!/bin/bash"
+
+declare input=$1
+declare output=$2
+convert "$input" -negate -threshold 52% "$output" 
+```
+
+Script can be downloaded to **/tmp/** on Linux via these commands:
+
+```Bash
+pushd /tmp
+wget wget https://github.com/CRBS/segmenter/wiki/data/mysegmenter.sh
+chmod a+x mysegmenter.sh
+popd
 ```
 
 **Example:**
