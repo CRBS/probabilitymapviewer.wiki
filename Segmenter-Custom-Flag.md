@@ -1,4 +1,6 @@
 [chm]: http://www.sci.utah.edu/software/chm.html
+[imagemagick]: http://www.imagemagick.org/
+
 
 ## --custom \<trained model,name,color,binary\>
 
@@ -31,3 +33,24 @@ A [CHM][chm] trained model is simply the output of running **CHM_train.sh** on t
 
 ### Adding external segmentation
 
+Adding an external segmentation is easy.  Simply create a script that takes two arguments. The first argument will be the input **png** file corresponding to the tile to segment and the 2nd argument is the full path where the script should output a grayscale 8-bit png image of the same size as the input **png** file.  This output file should set pixel values to 0 for areas of no segmentation and 255 for areas to have displayed in the color overlay in the Segmenter browser.
+
+**Expected script argument format:**
+
+```Bash
+mysegmenter.sh <input png tile file> <output segmentation png file>
+```
+
+**Example Script**
+This example script uses [ImageMagick][imagemagick] to invert (dark areas become light) and then threshold the image. Segmenting the brightest areas of the image.
+
+```Bash
+
+```
+
+**Example:**
+
+```Bash
+# assuming script is located at /tmp/mysegmenter.sh
+--custom /tmp/mysegmenter.sh,MyExternalSegmenter,green,external
+```
