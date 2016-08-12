@@ -5,6 +5,7 @@ Segmenter also supports collection mode with [DM4][dm4] files using [IMOD][imod]
 
 Follow the instructions on [Segmenter in collection mode](Segmenter-in-collection-mode), but make the following changes:
 
+* [IMOD][imod] is needed to convert the [DM4][dm4].  See [Installing IMOD](Installing-IMOD) for instructions.
 * Ignore the creation of the **slice_###** directory.
 * Replace **--collectionmode** flag with **--dm4collectionmode**
 * Make sure **--inputimage** is pointed to a directory where the **.dm4** files will be written to.  
