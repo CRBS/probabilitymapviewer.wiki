@@ -39,7 +39,7 @@ convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:pa
 ```Bash
 java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage tiles/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1
 ```
-**Things to note about above command**
+**Things to note about above command:**
 
 * **--matlab** path in above assumes [MATLAB compiled runtime][matlabruntime] was installed in the default location.  If installed else where this path neeeds to be adjusted, but should end with **v81** directory.
 
