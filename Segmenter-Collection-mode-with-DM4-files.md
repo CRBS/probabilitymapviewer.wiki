@@ -11,7 +11,9 @@ Follow the instructions on [Segmenter in collection mode](Segmenter-in-collectio
 * Replace **--collectionmode** flag with **--dm4collectionmode**
 * The **.dm4** files should be put under **collection/** directory
 
-Segmenter will convert the [DM4][dm4] files to tiles and store in them in **slice_###** directories. 
+Segmenter will look for the **2nd** newest [DM4][dm4] file and convert it to tiles and store in them in **slice_###** directories. 
+
+The reason for **2nd** is based on the premise that if a newer [DM4][dm4] file is being written, the previous one has been completely written to disk.
 
 ### Other flags specific to [DM4][dm4] collection mode
 
