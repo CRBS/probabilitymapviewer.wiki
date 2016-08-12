@@ -6,6 +6,8 @@
 
 This flag sets a custom CHM trained model to use for segmentation or lets caller set an external command to perform segmentation. This page is broken into two parts.  One part describes how to use this flag to set a custom [CHM][chm] trained model and the other part goes into setting an external command that performs segmentation.
 
+**NOTE:** Segmenter supports up to 10 segmentation algorithms.
+
 The **--custom** flag expects **4** values that are comma delimited:
 
 #### \<trained model, name, color,binary\>
