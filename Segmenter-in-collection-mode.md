@@ -72,4 +72,6 @@ which should bring a page that looks like the following screenshot where the "la
 
 Just like in [Segmenter in single image analysis mode](Segmenter-in-single-image-analysis-mode) the "layer" cake needs to be clicked on and the **Base image** and **Mitochondria_D8** check box needs to be clicked.
 
+![Collection mode](images/collectionmode.png)
+
 To shutdown Segmenter click the **red** power icon in the browser or in the window the Segmenter jar was invoked hit **Ctrl-c**
