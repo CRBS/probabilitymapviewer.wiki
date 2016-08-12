@@ -69,3 +69,7 @@ popd
 # assuming script is located at /tmp/mysegmenter.sh
 --custom /tmp/mysegmenter.sh,MyExternalSegmenter,blue,external
 ```
+
+Below is a screenshot of the above line if added to command line for Segmenter in the [Segmenter in single image analysis mode](Segmenter-in-single-image-analysis-mode)
+
+![example external segmenter](images/exampleexternalseg.png)
