@@ -2,6 +2,7 @@
 [matlabruntime]: http://www.mathworks.com/products/compiler/mcr/
 [java]: https://www.oracle.com/java/index.html
 [imod]: http://bio3d.colorado.edu/imod/download.html
+[wget]: https://en.wikipedia.org/wiki/Wget
 
 This page contains instructions on running Segmenter in collection mode.
 
@@ -12,6 +13,7 @@ This page contains instructions on running Segmenter in collection mode.
 * [Image Magick][imagemagick] command line programs (namely **convert**)
 * Internet connection
 * Web browser.  This tutorial was tested on Chrome 52 on linux.
+* [Wget][wget]
 
 ### Step 1) Install [MATLAB compiled runtime][matlabruntime]
 
