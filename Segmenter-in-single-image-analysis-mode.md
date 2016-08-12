@@ -49,6 +49,8 @@ java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage tiles/
 
 * **--cores** sets the number or CHM segmentation jobs that can run concurrently. For 128x128 tiles (default) each CHM job can take a few hundred megabytes of memory so setting the **--cores** should take into account available memory and cores.
 
+* Using **--custom** flag additional segmenters using [CHM][chm] or external algorithms can be added.  See [Segmenter Custom Flag](Segmenter-Custom-Flag) for more information.
+
 ### Step 5) View Segmenter in browser
 
 Launch browser and go to: [http://localhost:8080](http://localhost:8080)
