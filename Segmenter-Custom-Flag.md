@@ -10,7 +10,7 @@ The **--custom** flag expects **4** values that are comma delimited:
 
 Breakdown of each of these fields:
 
-* **trained model** Full path to [CHM][chm] trained model for [CHM][chm] segmentation or full path to command line script in case of external segmentation. See Adding [CHM][chm] trained model or Adding external segmentation sections below.
+* **trained model** Full path to [CHM][chm] trained model for [CHM][chm] segmentation or full path to command line script in case of external segmentation. See [Adding CHM trained model](Segmenter-Custom-Flag#adding-chm-trained-model) or [Adding external segmentation](#) sections below.
 
 * **name** Name that will show up in the Segmenter browser.  Spaces, funny characters other then **-** and **_** are not supported.
 
