@@ -35,13 +35,15 @@ sudo ./imod_4.7.15_RHEL6-64_CUDA6.0.csh -yes
 
 ### Step 4) Download and create example collection slice
 
-This step downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command.
+This step does a two things, first it downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command. Second a trained CHM model is downloaded and extracted.  This later step is needed cause collection mode does not yet support adding CHM models from the web interface.  
 
 ```Bash
 wget https://github.com/CRBS/segmenter/wiki/images/example.png
 mkdir -p collection/slice_000
 echo "name=mycollection" > collection/readme.props
 convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:page.x/128]" +repage +adjoin "collection/slice_000/0-%[filename:tile].png"
+wget https://github.com/CRBS/segmenter/wiki/data/mitod8l2s2.tar.gz
+tar -zxf mitod8l2s2.tar.gz
 ```
 
 ### Step 5) Launch Segmenter
