@@ -66,6 +66,10 @@ with the highest **###**
 ### Step 5) View Segmenter in browser
 
 Launch browser and go to: [http://localhost:8080](http://localhost:8080)
-which should bring a page that looks like the following:
+which should bring a page that looks like the following screenshot where the "layer" cake in the upper left corner has been clicked on showing the base image radio button and Mitochdondria_D8 which is a [CHM][chm] model that was added via the **--custom** flag:
 
-# TODO: NEED TO FINISH CAUSE RIGHT NOW SEGMENTER WILL DISPLAY WITH NO TRAINED MODELS
+![Initial collection mode](images/initialcollectionmode.png)
+
+Just like in [Segmenter in single image analysis mode](Segmenter-in-single-image-analysis-mode) the "layer" cake needs to be clicked on and the **Base image** and **Mitochondria_D8** check box needs to be clicked.
+
+
