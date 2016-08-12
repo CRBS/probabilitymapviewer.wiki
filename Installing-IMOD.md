@@ -1,4 +1,6 @@
-Download imod from: http://bio3d.colorado.edu/imod
+[imod]: http://bio3d.colorado.edu/imod/download.html
+
+Download [IMOD][imod] from: http://bio3d.colorado.edu/imod
 
 or via command line (commands below only work for Linux & mac) and follow installation instructions:
 
