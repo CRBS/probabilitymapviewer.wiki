@@ -8,7 +8,7 @@ This flag sets a custom CHM trained model to use for segmentation or lets caller
 
 The **--custom** flag expects **4** values that are comma delimited:
 
-### \<trained model, name, color,binary\>
+#### \<trained model, name, color,binary\>
 
 Breakdown of each of these fields:
 
