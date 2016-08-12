@@ -4,7 +4,10 @@
 [imod]: http://bio3d.colorado.edu/imod/download.html
 [wget]: https://en.wikipedia.org/wiki/Wget
 
-This page contains instructions on running Segmenter in collection mode.
+This page contains instructions on running Segmenter in collection mode where the images are pre-tiled.  
+
+For instructions on [DM4][dm4] collection mode see [Segmenter Collection mode with DM4 files
+](Segmenter-Collection-mode-with-DM4-files)
 
 ### Requirements to run this tutorial
 
