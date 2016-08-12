@@ -67,5 +67,5 @@ popd
 
 ```Bash
 # assuming script is located at /tmp/mysegmenter.sh
---custom /tmp/mysegmenter.sh,MyExternalSegmenter,green,external
+--custom /tmp/mysegmenter.sh,MyExternalSegmenter,blue,external
 ```
