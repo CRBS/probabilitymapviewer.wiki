@@ -54,6 +54,29 @@ tar -zxf mitod8l2s2.tar.gz
 java -jar segmenter-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage collection/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --expectedslices 1000 --collectiondelay 240 --collectionmode --custom mitod8l2s2/,Mitochondria_D8,red,chm
 ```
 
+**Things to note about above command:**
+
+* **--collectionmode** turns on collection mode where Segmenter will watch for new directories named **slice_###**
+
+* **--collectiondelay** delay in seconds that Segmenter waits before looking for a new **slice_###** directory
+
+* **--inputimage** path is where Segmenter will look for directories of format **slice_###** loading the directory
+with the highest **###**
+
+* **--expectedslices** Tells Segmenter how many images are in the collection.  This is used to move the green progress bar line on the cartoon 3d cube image.  
+
+* **--custom** This parameter lets the caller set a custom CHM model or even an external command line script to perform segmentation. See [Custom Flag](Segmenter-Custom-Flag) for more information.
+
+* **--matlab** path in above assumes [MATLAB compiled runtime][matlabruntime] was installed in the default location.  If installed else where this path neeeds to be adjusted, but should end with **v81** directory.
+
+* **--imageheight** and **--imagewidth** are set to the size of this example image.  For larger images set accordingly.
+
+* **--disableanalyzingtile** turns off a feature in Segmenter that displays a lighter color overlay tile for the tiles that are currently being processed.  Reason for this is some browsers (firefox) seem to cache this tile and never show the real segmentation.
+
+* **--cores** sets the number or CHM segmentation jobs that can run concurrently. For 128x128 tiles (default) each CHM job can take a few hundred megabytes of memory so setting the **--cores** should take into account available memory and cores.
+
+
+
 ### Step 6) View Segmenter in browser
 
 Launch browser and go to: [http://localhost:8080](http://localhost:8080)
