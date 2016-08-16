@@ -30,6 +30,8 @@ This step downloads [example.png](images/example.png) and tiles it using [ImageM
 
 ```Bash
 wget https://github.com/CRBS/segmenter/wiki/images/example.png
+# If no wget or on Mac os try:
+# curl -L https://github.com/CRBS/segmenter/wiki/images/example.png 
 mkdir tiles
 convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:page.x/128]" +repage +adjoin "tiles/0-%[filename:tile].png"
 ```
