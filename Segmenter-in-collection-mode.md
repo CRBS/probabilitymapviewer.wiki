@@ -3,6 +3,7 @@
 [java]: https://www.oracle.com/java/index.html
 [imod]: http://bio3d.colorado.edu/imod/download.html
 [wget]: https://en.wikipedia.org/wiki/Wget
+[dm4]: http://www.er-c.org/cbb/info/dmformat/
 
 This page contains instructions on running Segmenter in collection mode where the images are pre-tiled.  
 
