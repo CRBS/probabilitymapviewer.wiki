@@ -13,7 +13,7 @@ The **--custom** flag expects **** values that are comma delimited:
 
 Breakdown of each of these fields:
 
-* **script** Full path to command line script. See [Adding external probability map generator](Probability-Map-Viewer-Custom-Flag#adding-external-segmentation) sections below.
+* **script** Full path to command line script. 
 
 * **name** Name that will show up in the Probability Map Viewer browser.  Spaces, funny characters other then **-** and **_** are not supported.
 
