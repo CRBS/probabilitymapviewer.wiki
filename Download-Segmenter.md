@@ -1,9 +1,9 @@
 
-Visit: https://github.com/CRBS/segmenter/releases and download latest release of segmenter.
+Visit: https://github.com/CRBS/probabilitymapviewer/releases and download latest release of segmenter.
 
 Below is a screenshot with Segmenter **2.4.0** link circled in red:
 
-![download segmenter](images/downloadsegmenter.png)  
+![Download Probability Map Viewer](images/downloadsegmenter.png)  
 
 Or using **wget** run the following command to download **2.4.0**:
 
