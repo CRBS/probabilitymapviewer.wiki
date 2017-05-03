@@ -3,7 +3,7 @@
 
 Probability Map Viewer also supports collection mode with [DM4][dm4] files using [IMOD][imod] to do the conversion.
 
-Follow the instructions on [Probability Map Viewer in collection mode](Segmenter-in-collection-mode), but make the following changes:
+Follow the instructions on [Probability Map Viewer in collection mode](Probability-Map-Viewer-in-collection-mode), but make the following changes:
 
 * [IMOD][imod] is needed to convert the [DM4][dm4].  See [Installing IMOD](Installing-IMOD) for instructions.
 * Skip the creation of the **slice_###** directory.
