@@ -27,7 +27,7 @@ v2.3
 ```
 
 
-**Update version of Segmenter**
+**Update version of Probability Map Viewer**
 
 Run **mvn versions:set** and when prompted set new version (basically what will be the tag name minus the **v** prefix)
 
@@ -36,16 +36,16 @@ mvn versions:set
 [INFO] Scanning for projects...
 [INFO]                                                                         
 [INFO] ------------------------------------------------------------------------
-[INFO] Building segmenter 2.4.1-RC
+[INFO] Building probabilitymapviewer 2.4.1-RC
 [INFO] ------------------------------------------------------------------------
 [INFO] 
-[INFO] --- versions-maven-plugin:2.3:set (default-cli) @ segmenter ---
+[INFO] --- versions-maven-plugin:2.3:set (default-cli) @ probabilitymapviewer ---
 Enter the new version to set 2.4.1-RC: : 2.4.1-alpha
 [INFO] Searching for local aggregator root...
-[INFO] Local aggregation root: /home/churas/src/segmenter
-[INFO] Processing change of edu.ucsd.crbs.segmenter:segmenter:2.4.1-RC -> 2.4.1-alpha
-[INFO] Processing edu.ucsd.crbs.segmenter:segmenter
-[INFO]     Updating project edu.ucsd.crbs.segmenter:segmenter
+[INFO] Local aggregation root: /home/churas/src/probabilitymapviewer
+[INFO] Processing change of edu.ucsd.crbs.probabilitymapviewer:probabilitymapviewer:2.4.1-RC -> 2.4.1-alpha
+[INFO] Processing edu.ucsd.crbs.probabilitymapviewer:probabilitymapviewer
+[INFO]     Updating project edu.ucsd.crbs.probabilitymapviewer:probabilitymapviewer
 [INFO]         from version 2.4.1-RC to 2.4.1-alpha
 [INFO] 
 [INFO] ------------------------------------------------------------------------
@@ -84,10 +84,10 @@ The tag should be visible from github now.  If not something is wrong.
 
 # Create relase on github
 
-* Go to https://github.com/crbs/segmenter/releases
+* Go to https://github.com/crbs/probabilitymapviewer/releases
 
 * **Draft** a new release setting the **tag** to the version just created off of the master branch. 
 
-* Attach **target/segmenter-<TAG NAME>-jar-with-dependencies.jar** file to the release and save changes
+* Attach **target/probabilitymapviewer-<TAG NAME>-jar-with-dependencies.jar** file to the release and save changes
 
 * When satisified click **Publish Release**
