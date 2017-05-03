@@ -1,5 +1,5 @@
 
-Visit: https://github.com/CRBS/probabilitymapviewer/releases and download latest release of segmenter.
+Visit: https://github.com/CRBS/probabilitymapviewer/releases and download latest release of Probability Map Viewer.
 
 Below is a screenshot with Segmenter **2.4.0** link circled in red:
 
