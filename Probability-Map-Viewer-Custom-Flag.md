@@ -1,14 +1,13 @@
 [chm]: http://www.sci.utah.edu/software/chm.html
 [imagemagick]: http://www.imagemagick.org/
 
-
-## --custom \<trained model,name,color,binary\>
+## --custom \<trained model,name,color\>
 
 This flag lets caller set an external command to perform probability map generation. 
 
 **NOTE:** Probability Map Viewer supports up to 10 probability map generation algorithms.
 
-The **--custom** flag expects **4** values that are comma delimited:
+The **--custom** flag expects **** values that are comma delimited:
 
 #### \<script, name, color\>
 
