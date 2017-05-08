@@ -1,15 +1,15 @@
 [chm]: http://www.sci.utah.edu/software/chm.html
 [imagemagick]: http://www.imagemagick.org/
 
-## --custom \<trained model,name,color\>
+## --custom \<script,name,color,(optional optargs)\>
 
 This flag lets caller set an external command to perform probability map generation. 
 
-**NOTE:** Probability Map Viewer supports up to 10 probability map generation algorithms.
+**NOTE:** Probability Map Viewer supports up to 10 probability map generation algorithms displayed concurrently.
 
-The **--custom** flag expects **3** values that are comma delimited:
+The **--custom** flag expects **3** values that are comma delimited, but does support **4** values that are comma delimited:
 
-#### \<script, name, color\>
+#### \<script, name, color, (optional optargs)\>
 
 Breakdown of each of these fields:
 
@@ -18,6 +18,8 @@ Breakdown of each of these fields:
 * **name** Name that will show up in the Probability Map Viewer browser.  Spaces, funny characters other then **-** and **_** are not supported.
 
 * **color** Sets the color of the overlay in Probability Map Viewer.  Can be one of the following: red,green,blue,yellow,magenta,cyan
+
+* **optargs** Lets caller pass additional arguments to **script** These arguments are passed immediately after the first two arguments which are described below. 
 
 ## External probability map generation script
 
