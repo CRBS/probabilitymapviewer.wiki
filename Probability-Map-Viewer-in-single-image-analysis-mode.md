@@ -4,8 +4,9 @@
 [wget]: https://en.wikipedia.org/wiki/Wget
 [chrome]: https://www.google.com/chrome/browser/desktop/
 [centos]: https://www.centos.org/
+[singularity]: http://singularity.lbl.gov/
 
-This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs probability map generation on a single tiled image.
+This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs probability map generation on a single tiled image using Image Magick convert utility.
 
 ### Requirements to run this tutorial
 
@@ -15,6 +16,7 @@ This page provides a tutorial on running Probability Map Viewer in single image 
 * Internet connection
 * Web browser. This tutorial was tested on [Chrome][chrome] 52 on [Centos 7.2][centos].
 * [Wget][wget]
+* [Singularity][singularity] version 2.2+
 
 ### Step 1) Install [MATLAB compiled runtime][matlabruntime]
 
