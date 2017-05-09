@@ -5,7 +5,7 @@
 [chrome]: https://www.google.com/chrome/browser/desktop/
 [centos]: https://www.centos.org/
 
-This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs segmentation on a single tiled image.
+This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs probability map generation on a single tiled image.
 
 ### Requirements to run this tutorial
 
@@ -39,11 +39,9 @@ convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:pa
 ### Step 4) Launch Probability Map Viewer
 
 ```Bash
-java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage tiles/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1
+java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage ./tiles --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --custom
 ```
 **Things to note about above command:**
-
-* **--matlab** path in above assumes [MATLAB compiled runtime][matlabruntime] was installed in the default location.  If installed else where this path neeeds to be adjusted, but should end with **v81** directory.
 
 * **--imageheight** and **--imagewidth** are set to the size of this example image.  For larger images set accordingly.
 
