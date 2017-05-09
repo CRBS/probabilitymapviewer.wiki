@@ -14,9 +14,9 @@ viewable locally or remotely via a web browser.
 
 Probability map generation can be performed by any external command line script.
 
-### [Probability Map Viewer in single image analysis mode](Segmenter-in-single-image-analysis-mode)
+### [Probability Map Viewer in single image analysis mode](Probability-Map-Viewer-in-single-image-analysis-mode)
 
-### [Probability Map Viewer in collection mode](Segmenter-in-collection-mode)
+### [Probability Map Viewer in collection mode](Probability-Map-Viewer-in-collection-mode)
 
 
 
