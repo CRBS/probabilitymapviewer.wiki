@@ -9,7 +9,7 @@ This flag lets caller set an external command to perform probability map generat
 
 The **--custom** flag expects **3** values that are comma delimited, but does support **4** values that are comma delimited:
 
-#### \<script, name, color, (optional optarg)\>
+#### \<script, name, color, (optional arg aka optarg)\>
 
 Breakdown of each of these fields:
 
@@ -19,7 +19,7 @@ Breakdown of each of these fields:
 
 * **color** Sets the color of the overlay in Probability Map Viewer.  Can be one of the following: red,green,blue,yellow,magenta,cyan
 
-* **(optional optarg)** Lets caller pass single additional argument to **script** This argument is argument is passed immediately to the right of the first two arguments described below.
+* **(optional optarg)** Lets caller pass **single** additional argument to **script** This argument is argument is passed immediately to the right of the first two arguments described below. Yeah I know the single argument needs to be fixed. 
 
 ## External probability map generation script
 
