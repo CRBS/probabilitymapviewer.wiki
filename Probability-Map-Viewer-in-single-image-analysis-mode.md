@@ -77,8 +77,10 @@ Click on layer icon again and click the checkbox for the newly added layer **Thr
 
 ![overlay added](images/modeladded.png)
 
-The solid colored overlays are those to be analyzed.  After 10-20 seconds the probability maps will replace the solid colored overlays with probability maps as seen below:
+The solid colored overlays are those to be analyzed.  After 10 or so seconds the solid colored overlays will be replaced with probability maps as seen below:
 
 ![some probability maps](images/somesegmentation.png)
+
+Feel free to left click and drag the mouse to move around the image. As the image is panning the Probability Map Viewer will generate probability maps for the tiles displayed.
 
 To shutdown Probability Map Viewer click the **red** power icon in the browser or in the window the Probability Map Viewer jar was invoked hit **Ctrl** **c**
