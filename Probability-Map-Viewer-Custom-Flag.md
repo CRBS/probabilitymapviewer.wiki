@@ -28,7 +28,7 @@ Adding an external probability map generation is easy.  Simply create a script t
 **Expected script argument format:**
 
 ```Bash
-myprobmapgenerator.sh <input png tile file> <output probability map png file>
+myprobmapgenerator.sh <input tile> <output tile> <threshold cut off ie 50%>
 ```
 
 **Example Script**
@@ -37,10 +37,20 @@ This example script uses [ImageMagick][imagemagick] to invert (dark areas become
 **Example myprobmapgenerator.sh script:**
 
 ```Bash
-#!/bin/bash"
+#!/bin/bash
+
+if [ $# -ne 3 ] ; then
+  echo "$0 <input tile> <output tile> <threshold cut off ie 50%>"
+  echo ""
+  echo "Uses ImageMagick convert command to threshold image tile passed in"
+  echo "value in <threshold cut off> above is passed to -threshold flag"
+  echo ""
+  exit 1
+fi
 
 declare input=$1
 declare output=$2
+declare thresh=$3
 convert "$input" -negate -threshold 52% "$output" 
 ```
 
@@ -57,7 +67,7 @@ popd
 
 ```Bash
 # assuming script is located at /tmp/myprobmapgenerator.sh
---custom /tmp/myprobmapgenerator.sh,MyExternalprobmapgen,blue
+--custom /tmp/myprobmapgenerator.sh,MyExternalprobmapgen,blue,25%
 ```
 
 Below is a screenshot of the above line if added to command line for Probability Map Viewer in the [Probability Map Viewer in single image analysis mode](Probability-Map-Viewer-in-single-image-analysis-mode)
