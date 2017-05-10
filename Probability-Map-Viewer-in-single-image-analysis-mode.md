@@ -5,7 +5,7 @@
 [chrome]: https://www.google.com/chrome/browser/desktop/
 [centos]: https://www.centos.org/
 
-This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs probability map generation on a single tiled image using Image Magick convert utility.
+This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs probability map generation on a single tiled image using Image Magick convert utility to threshold the image.
 
 ### Requirements to run this tutorial
 
@@ -26,17 +26,23 @@ This page provides a tutorial on running Probability Map Viewer in single image 
 This step downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command
 
 ```Bash
-wget https://github.com/CRBS/segmenter/wiki/images/example.png
+wget https://github.com/CRBS/probabilitymapviewer/wiki/images/example.png
 # If no wget or on Mac os try:
-# curl -L https://github.com/CRBS/segmenter/wiki/images/example.png 
+# curl -L https://github.com/CRBS/probabilitymapviewer/wiki/images/example.png 
 mkdir tiles
 convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:page.x/128]" +repage +adjoin "tiles/0-%[filename:tile].png"
 ```
 
-### Step 3) Launch Probability Map Viewer
+### Step 4) Download threshold script
+```Bash
+wget https://github.com/CRBS/probabilitymapviewer/wiki/data/myprobmapgenerator.sh
+chmod a+x myprobmapgenerator.sh
+```
+
+### Step 4) Launch Probability Map Viewer
 
 ```Bash
-java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage ./tiles --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --custom 
+java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage ./tiles --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --custom Threshold,red,./myprobmapgenerator.sh,52%
 ```
 **Things to note about above command:**
 
@@ -44,9 +50,9 @@ java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputi
 
 * **--disableanalyzingtile** turns off a feature in Probability Map Viewer that displays a lighter color overlay tile for the tiles that are currently being processed.  Reason for this is some browsers (firefox) seem to cache this tile and never show the real probability map.
 
-* **--cores** sets the number or CHM segmentation jobs that can run concurrently. For 128x128 tiles (default) each CHM job can take a few hundred megabytes of memory so setting the **--cores** should take into account available memory and cores.
+* **--cores** sets the number or probability map generator jobs that can run concurrently. This lets a user throttle the load on the server for more intensive processing such as CHM.
 
-* Additional probability map generators using [CHM][chm] or external algorithms can be added via **--custom** flag.  See [Probability Map Viewer Custom Flag](Probability-Map-Viewer-Custom-Flag) for more information.
+*  **--custom** flag lets caller add probability map generator scripts.  See [Probability Map Viewer Custom Flag](Probability-Map-Viewer-Custom-Flag) for more information.
 
 ### Step 5) View Probability Map Viewer in browser
 
