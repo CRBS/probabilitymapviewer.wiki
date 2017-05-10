@@ -5,7 +5,7 @@
 [chrome]: https://www.google.com/chrome/browser/desktop/
 [centos]: https://www.centos.org/
 
-This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs segmentation on a single tiled image.
+This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs probability map generation on a single tiled image using Image Magick convert utility.
 
 ### Requirements to run this tutorial
 
@@ -16,15 +16,12 @@ This page provides a tutorial on running Probability Map Viewer in single image 
 * Web browser. This tutorial was tested on [Chrome][chrome] 52 on [Centos 7.2][centos].
 * [Wget][wget]
 
-### Step 1) Install [MATLAB compiled runtime][matlabruntime]
 
-[Instructions can be found here](Installing-Matlab-Compiled-Runtime)
-
-### Step 2) Download Probability Map Viewer
+### Step 1) Download Probability Map Viewer
 
 [Instructions can be found here](Download-Probability-Map-Viewer)
 
-### Step 3) Tile image
+### Step 2) Tile image
 
 This step downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command
 
@@ -36,14 +33,12 @@ mkdir tiles
 convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:page.x/128]" +repage +adjoin "tiles/0-%[filename:tile].png"
 ```
 
-### Step 4) Launch Probability Map Viewer
+### Step 3) Launch Probability Map Viewer
 
 ```Bash
-java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage tiles/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1
+java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage ./tiles --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --custom 
 ```
 **Things to note about above command:**
-
-* **--matlab** path in above assumes [MATLAB compiled runtime][matlabruntime] was installed in the default location.  If installed else where this path neeeds to be adjusted, but should end with **v81** directory.
 
 * **--imageheight** and **--imagewidth** are set to the size of this example image.  For larger images set accordingly.
 
@@ -70,16 +65,9 @@ Image should now be visible as seen below:
 
 ![image shown](images/imageshown.png)
 
+### Step 7) Display threshold probability map generation
 
-### Step 6) Add CHM probability map generation
-
-On left side of display click on **Green** plus sign icon to add a CHM probability map generation layer. Doing this will display a menu as seen below. Choose **mitochrondrion_D8_L2_S2** Pick a color and click **Add**
-
-![add model](images/addmodel.png)
-
-### Step 7) Display CHM probability map generation
-
-Click on layer icon again and click the checkbox for the newly added layer **mitochrondion_D8_L2_S2** this should add the overlay as seen below:
+Click on layer icon again and click the checkbox for the newly added layer **Threshold** this should add the overlay as seen below:
 
 ![overlay added](images/modeladded.png)
 
