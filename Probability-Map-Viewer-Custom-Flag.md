@@ -19,7 +19,7 @@ Breakdown of each of these fields:
 
 * **color** Sets the color of the overlay in Probability Map Viewer.  Can be one of the following: red,green,blue,yellow,magenta,cyan
 
-* **(optional optarg)** Lets caller pass **single** additional argument to **script** This argument is argument is passed immediately to the right of the first two arguments described below. Yeah I know the single argument needs to be fixed. 
+* **(optional optarg)** Lets caller pass **single** additional argument to **script** This argument is argument is passed immediately to the right of the first two arguments described below. There is a ticket (issue #2) to get support for multiple optional arguments.
 
 ## External probability map generation script
 
