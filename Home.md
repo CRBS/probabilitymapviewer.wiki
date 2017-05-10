@@ -19,6 +19,3 @@ Probability map generation can be performed by any external command line script.
 ### [Probability Map Viewer in collection mode](Probability-Map-Viewer-in-collection-mode)
 
 
-![some probability maps](wiki/images/somesegmentation.png)
-
-
