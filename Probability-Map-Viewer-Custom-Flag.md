@@ -70,6 +70,5 @@ popd
 --custom Threshold,/tmp/myprobmapgenerator.sh,blue,25%
 ```
 
-Below is a screenshot of the above line if added to command line for Probability Map Viewer in the [Probability Map Viewer in single image analysis mode](Probability-Map-Viewer-in-single-image-analysis-mode)
+For example, see [Probability Map Viewer in single image analysis mode](Probability-Map-Viewer-in-single-image-analysis-mode)
 
-![example external probability map viewer](images/exampleexternalseg.png)
