@@ -67,7 +67,7 @@ popd
 
 ```Bash
 # assuming script is located at /tmp/myprobmapgenerator.sh
---custom /tmp/myprobmapgenerator.sh,MyExternalprobmapgen,blue,25%
+--custom Threshold,/tmp/myprobmapgenerator.sh,blue,25%
 ```
 
 Below is a screenshot of the above line if added to command line for Probability Map Viewer in the [Probability Map Viewer in single image analysis mode](Probability-Map-Viewer-in-single-image-analysis-mode)
