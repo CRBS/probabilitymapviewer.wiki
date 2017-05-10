@@ -36,14 +36,14 @@ wget https://github.com/CRBS/probabilitymapviewer/wiki/images/example.png
 mkdir -p collection/slice_000
 echo "name=mycollection" > collection/readme.props
 convert example.png -crop 128x128 -set filename:tile "r%[fx:page.y/128]_c%[fx:page.x/128]" +repage +adjoin "collection/slice_000/0-%[filename:tile].png"
-wget https://github.com/CRBS/probabilitymapviewer/wiki/data/mitod8l2s2.tar.gz
-tar -zxf mitod8l2s2.tar.gz
+wget https://github.com/CRBS/probabilitymapviewer/wiki/data/myprobmapgenerator.sh
+chmod a+x myprobmapgenerator.sh
 ```
 
 ### Step 4) Launch Probability Map Viewer
 
 ```Bash
-java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage collection/ --matlab /usr/local/MATLAB/MATLAB_Compiler_Runtime/v81 --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --expectedslices 1000 --collectiondelay 240 --collectionmode --custom mitod8l2s2/,Mitochondria_D8,red
+java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage ./collection/ --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --expectedslices 1000 --collectiondelay 240 --collectionmode --custom Threshold,red,./myprobmapgenerator.sh,52%
 ```
 
 **Things to note about above command:**
@@ -58,8 +58,6 @@ with the highest **###**
 * **--expectedslices** Tells Probability Map Viewer how many images are in the collection.  This is used to move the green progress bar line on the cartoon 3d cube image.  
 
 * **--custom** This parameter lets the caller set an external command line script to perform probability map generation. See [Custom Flag](Probability-Map-Viewer-Custom-Flag) for more information.
-
-* **--matlab** path in above assumes [MATLAB compiled runtime][matlabruntime] was installed in the default location.  If installed else where this path neeeds to be adjusted, but should end with **v81** directory.
 
 * **--imageheight** and **--imagewidth** are set to the size of this example image.  For larger images set accordingly.
 
