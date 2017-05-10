@@ -19,15 +19,13 @@ For instructions on [DM4][dm4] collection mode see [Probability Map Viewer Colle
 * Web browser.  This tutorial was tested on Chrome 52 on linux.
 * [Wget][wget]
 
-### Step 1) Install [MATLAB compiled runtime][matlabruntime]
 
-[Instructions can be found here](Installing-Matlab-Compiled-Runtime)
 
-### Step 2) Download Probability Map Viewer
+### Step 1) Download Probability Map Viewer
 
 [Instructions can be found here](Download-Probability-Map-Viewer)
 
-### Step 3) Download and create example collection slice
+### Step 2) Download and create example collection slice
 
 This step does a two things, first it downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command. Second a trained CHM model is downloaded and extracted.  This later step is needed cause collection mode does not yet support adding CHM models from the web interface.  
 
@@ -40,7 +38,7 @@ wget https://github.com/CRBS/probabilitymapviewer/wiki/data/myprobmapgenerator.s
 chmod a+x myprobmapgenerator.sh
 ```
 
-### Step 4) Launch Probability Map Viewer
+### Step 3) Launch Probability Map Viewer
 
 ```Bash
 java -jar probabilitymapviewer-2.4.0-SNAPSHOT-jar-with-dependencies.jar --inputimage ./collection/ --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --expectedslices 1000 --collectiondelay 240 --collectionmode --custom Threshold,red,./myprobmapgenerator.sh,52%
@@ -63,16 +61,16 @@ with the highest **###**
 
 * **--disableanalyzingtile** turns off a feature in Probability Map Viewer that displays a lighter color overlay tile for the tiles that are currently being processed.  Reason for this is some browsers (firefox) seem to cache this tile and never show the real segmentation.
 
-* **--cores** sets the number or CHM probability map generation jobs that can run concurrently. For 128x128 tiles (default) each CHM job can take a few hundred megabytes of memory so setting the **--cores** should take into account available memory and cores.
+* **--cores** sets the number of probability map generation jobs that can run concurrently. 
 
-### Step 5) View Probability Map Viewer in browser
+### Step 4) View Probability Map Viewer in browser
 
 Launch browser and go to: [http://localhost:8080](http://localhost:8080)
-which should bring a page that looks like the following screenshot where the "layer" cake in the upper left corner has been clicked on showing the base image radio button and Mitochdondria_D8 which is a [CHM][chm] model that was added via the **--custom** flag:
+which should bring a page that looks like the following screenshot where the "layer" cake in the upper left corner has been clicked on showing the base image radio button and Threshold which is a probability map generator that was added via the **--custom** flag:
 
 ![Initial collection mode](images/initialcollectionmode.png)
 
-Just like in [Probability Map Viewer in single image analysis mode](Probability-Map-Viewer-in-single-image-analysis-mode) the "layer" cake needs to be clicked on and the **Base image** and **Mitochondria_D8** check box needs to be clicked.
+Just like in [Probability Map Viewer in single image analysis mode](Probability-Map-Viewer-in-single-image-analysis-mode) the "layer" cake needs to be clicked on and the **Base image** and **Threshold** check box needs to be clicked.
 
 ![Collection mode](images/collectionmode.png)
 
