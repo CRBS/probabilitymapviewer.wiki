@@ -1,6 +1,6 @@
 [gimp]: http://www.gimp.org
 
-The trained models stored in Segmenter were trained on data that roughly had the following operations performed on them:
+The trained models stored in Probability Map Viewer were trained on data that roughly had the following operations performed on them:
 
 * Auto Contrast (Under Auto section in [Gimp][gimp]
 * Gaussian blur (Under Filter section in [Gimp][gimp]
