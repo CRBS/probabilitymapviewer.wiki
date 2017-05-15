@@ -1,12 +1,11 @@
-[gimp]: http://www.gimp.org
+[chmutil]: https://github.com/crbs/chmutil
 
-The trained models stored in Probability Map Viewer were trained on data that roughly had the following operations performed on them:
+The trained models stored in Probability Map Viewer were trained on data with the following operation applied:
 
-* Auto Contrast (Under Auto section in [Gimp][gimp]
-* Gaussian blur (Under Filter section in [Gimp][gimp]
+* Auto Contrast (Using [CHMutil][chmutil])
 
-**Example convert command that does similar operations:**
+Example invocation:
 
 ```Bash
-convert foo.png -set colorspace Gray -separate -average -auto-level -equalize -gaussian-blur 5x2 foo_eqandblur.png
+createchmimage.py foo.png --autocontrast foo_ac.png
 ```
