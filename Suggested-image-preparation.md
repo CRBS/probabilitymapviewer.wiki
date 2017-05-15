@@ -1,6 +1,6 @@
 [chmutil]: https://github.com/crbs/chmutil
 
-The trained models stored in Probability Map Viewer were trained on data with the following operation applied:
+The trained models used with Probability Map Viewer were trained on data with the following operation applied:
 
 * Auto Contrast (Using [CHMutil][chmutil])
 
