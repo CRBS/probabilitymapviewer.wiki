@@ -3,7 +3,7 @@
 Probability Map Viewer expects an image to be broken into tiles when running in [Single image analysis mode](Probability-Map-Viewer-in-single-image-analysis-mode). This page provides instructions on two different ways of tiling an image using [ImageMagick][imagemagick] **convert** or using [chmutil][chmutil] **createchmimage.py**. 
 
 ## Using [chmutil][chmutil] command line tool **createchmimage.py**
-
+Here is an example on how to tile an image named **foo.png** via **convert** command:
 ```Bash
 createchmimage.py foo.png --gentiles ./tiles --tilesize 128
 ```
