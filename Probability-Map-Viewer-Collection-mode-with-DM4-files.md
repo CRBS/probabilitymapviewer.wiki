@@ -1,6 +1,6 @@
 [dm4]: http://www.er-c.org/cbb/info/dmformat/
 [imod]: http://bio3d.colorado.edu/imod/
-
+[chmutil]: https://github.com/crbs/chmutil
 Probability Map Viewer also supports collection mode with [DM4][dm4] files using [IMOD][imod] to do the conversion.
 
 Follow the instructions on [Probability Map Viewer in collection mode](Probability-Map-Viewer-in-collection-mode), but make the following changes:
@@ -10,6 +10,7 @@ Follow the instructions on [Probability Map Viewer in collection mode](Probabili
 * Skip download of **example.png** and **convert** command.
 * Replace **--collectionmode** flag with **--dm4collectionmode**
 * The **.dm4** files should be put under **collection/** directory
+* [chmutil][chmutil] needs to be installed on machine to assist in [dm4][dm4] file conversion
 
 Probability Map Viewer will look for the **2nd** newest [DM4][dm4] file and convert it to tiles and store in them in **slice_###** directories. 
 
