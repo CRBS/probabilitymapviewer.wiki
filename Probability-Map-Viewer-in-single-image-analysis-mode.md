@@ -10,7 +10,7 @@ This page provides a tutorial on running Probability Map Viewer in single image 
 ### Requirements to run this tutorial
 
 * Centos 6+, Ubuntu 12+, and most other linux distributions should work
-* [Java][java] 7+ **(jdk to build)**
+* [Java][java] 8+ **(jdk to build)**
 * [Image Magick][imagemagick] command line programs (namely **convert**)
 * Internet connection
 * Web browser. This tutorial was tested on [Chrome][chrome] 52 on [Centos 7.2][centos].

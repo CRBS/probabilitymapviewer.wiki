@@ -13,7 +13,7 @@ For instructions on [DM4][dm4] collection mode see [Probability Map Viewer Colle
 ### Requirements to run this tutorial
 
 * Centos 6+, Ubuntu 12+, and most other linux distributions should work
-* [Java][java] 7+ **(jdk to build)**
+* [Java][java] 8+ **(jdk to build)**
 * [Image Magick][imagemagick] command line programs (namely **convert**)
 * Internet connection
 * Web browser.  This tutorial was tested on Chrome 52 on linux.
