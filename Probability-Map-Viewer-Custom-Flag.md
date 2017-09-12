@@ -7,7 +7,7 @@ This flag lets caller set an external command to perform probability map generat
 
 **NOTE:** Probability Map Viewer supports up to 10 probability map generation algorithms displayed concurrently.
 
-The **--custom** flag expects **3** values that are comma delimited, but does support **4** values that are comma delimited:
+The **--custom** flag expects **3** values that are comma delimited, with optional **4th** parameter. The parameters are comma delimited:
 
 #### \<script, name, color, (optional arg aka optarg)\>
 
