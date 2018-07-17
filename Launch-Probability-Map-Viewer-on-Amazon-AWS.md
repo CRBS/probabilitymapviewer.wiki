@@ -1,1 +1,0 @@
-This page describes steps to launch Probability Map Viewer on Amazon AWS using the CloudFormation link below. 
