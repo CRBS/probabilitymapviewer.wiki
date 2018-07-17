@@ -11,24 +11,17 @@ mvn clean test install
 ```
 All tests should pass
 
-# Committing code
-
-Before doing a release, the code must be assigned a new version, committed to github, and tagged in the github repo.  
-
-First run **git tag** to find the latest version.  Pick the next highest version number.  The tags in github start with **v** because versions cannot start with numeric value.  
-
-**git tag example:**
+Also its a good idea to check code coverage of tests by running:
 
 ```Bash
-$ git tag
-v2.4.0
-v2.3
+make coverage
 ```
-
 
 **Update version of Probability Map Viewer**
 
-Run **mvn versions:set** and when prompted set new version (basically what will be the tag name minus the **v** prefix)
+Before doing a release code must be committed and the version of the software, must be unique cause the release step will create a **git** tag. Development versions can have a suffix such as **rc#** or **dev#** ie rc1 or dev1.
+
+Run **make updateversion** (which runs mvn versions:set) and when prompted set new version (basically what will be the tag name minus the **v** prefix)
 
 ```Bash
 mvn versions:set
@@ -62,38 +55,6 @@ Commit the above changes and push to **master**:
 git commit -m 'message...' pom.xml
 git push origin master
 ```
-
-# Tagging code
-
-Now tag source with version:
-
-```Bash
-git tag -a v2.4.1-alpha -m 'Information describing release'
-```
-
-Don't worry if you screw up you can add commit more changes, push those changes and then perform **git tag** adding -f flag for change the tag (Warning: don't do this if you have pushed the tag which is the next step)
-
-Push the tag to github:
-
-```Bash
-git push origin v2.4.1-alpha
-```
-
-The tag should be visible from github now.  If not something is wrong.
-
-# Create cloudformation template for version
-
-Run **make awsdist** to create cloudformation template for version of software. 
-
-```Bash
-make awsdist
-```
-
-# Release cloudformation template for version
-
-```Bash
-make release
-
 
 # Create relase on github
 
