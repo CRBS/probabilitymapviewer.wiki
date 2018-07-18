@@ -26,6 +26,8 @@ The following is required to run Probability Map Viewer locally
 
 [Launch Probability Map Viewer via AWS CloudFormation](Launch-Probability-Map-Viewer-via-AWS-CloudFormation)
 
+Once the [CloudFormation][cloudformation] template is complete just [ssh][ssh] into the machine and continue with **Step 2**
+
 ### Step 2) Tile image
 
 This step downloads [example.png](images/example.png) and tiles it using [ImageMagick's convert][imagemagick] command
