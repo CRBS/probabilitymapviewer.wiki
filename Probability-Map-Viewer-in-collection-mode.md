@@ -35,7 +35,7 @@ The following is required to run Probability Map Viewer locally
 Once the [CloudFormation][cloudformation] template is complete just [ssh][ssh] into the machine and continue with **Step 2**
 
 ```Bash
-ssh ubuntu@PUBLIC_IP_ADDRESS
+ssh ubuntu@<PUBLIC_IP_ADDRESS>
 ```
 
 ### Step 2) Download and create example collection slice
@@ -80,7 +80,7 @@ with the highest **###**
 
 Launch browser and go to: [http://localhost:8080](http://localhost:8080) which should bring a page that looks like the following screenshot where the "layer" cake in the upper left corner has been clicked on showing the base image radio button and Threshold which is a probability map generator that was added via the **--custom** flag:
 
-**NOTE:** Replace localhost with PUBLIC_IP_ADDRESS if using [AWS CloudFormation][cloudformation] to run Probability Map Viewer
+**NOTE:** Replace **localhost** in url above with **\<PUBLIC_IP_ADDRESS\>**  if using [AWS CloudFormation][cloudformation] to run Probability Map Viewer
 
 ![Initial collection mode](images/initialcollectionmode.png)
 
