@@ -18,4 +18,6 @@ Probability map generation can be performed by any external command line script.
 
 ### [Probability Map Viewer in collection mode](Probability-Map-Viewer-in-collection-mode)
 
+### [Launching Probability Map Viewer via AWS CloudFormation](Launch-Probability-Map-Viewer-via-AWS-CloudFormation)
+
 
