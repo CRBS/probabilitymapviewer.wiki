@@ -30,7 +30,7 @@ The following is required to run Probability Map Viewer locally
 Once the [CloudFormation][cloudformation] template is complete just [ssh][ssh] into the machine and continue with **Step 2**
 
 ```Bash
-ssh ubuntu@PUBLIC_IP_ADDRESS
+ssh ubuntu@<PUBLIC_IP_ADDRESS>
 ```
 
 ### Step 2) Tile image
@@ -70,6 +70,8 @@ java -jar probabilitymapviewer-3.0.0-jar-with-dependencies.jar --inputimage ./ti
 
 Launch browser and go to: [http://localhost:8080](http://localhost:8080)
 which should bring a page that looks like the following:
+
+**NOTE:** Replace **localhost** in url above with **\<PUBLIC_IP_ADDRESS\>**  if using [AWS CloudFormation][cloudformation] to run Probability Map Viewer
 
 ![initial page](images/initialscreen.png)
 
