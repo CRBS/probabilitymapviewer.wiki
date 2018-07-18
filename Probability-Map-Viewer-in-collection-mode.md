@@ -10,20 +10,29 @@ This page contains instructions on running Probability Map Viewer in collection 
 For instructions on [DM4][dm4] collection mode see [Probability Map Viewer Collection mode with DM4 files
 ](Probability-Map-Viewer-Collection-mode-with-DM4-files)
 
-### Requirements to run this tutorial
+### Step 1) Download Probability Map Viewer
+
+The following is required to run Probability Map Viewer locally
 
 * Centos 6+, Ubuntu 12+, and most other linux distributions should work
 * [Java][java] 8+ **(jdk to build)**
 * [Image Magick][imagemagick] command line programs (namely **convert**)
 * Internet connection
-* Web browser.  This tutorial was tested on Chrome 52 on linux.
+* Web browser. This tutorial was tested on [Chrome][chrome] 52 on [Centos 7.2][centos].
 * [Wget][wget]
 
-
-
-### Step 1) Download Probability Map Viewer
-
+**To Download:**
 [Instructions can be found here](Download-Probability-Map-Viewer)
+
+### Step 1a) Alternate - Run via AWS CloudFormation
+
+[Launch Probability Map Viewer via AWS CloudFormation](Launch-Probability-Map-Viewer-via-AWS-CloudFormation)
+
+Once the [CloudFormation][cloudformation] template is complete just [ssh][ssh] into the machine and continue with **Step 2**
+
+```Bash
+ssh ubuntu@PUBLIC_IP_ADDRESS
+```
 
 ### Step 2) Download and create example collection slice
 
