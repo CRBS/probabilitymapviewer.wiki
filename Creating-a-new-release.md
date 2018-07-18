@@ -1,3 +1,5 @@
+[s3]: https://aws.amazon.com/s3
+
 **NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
 
 ### NOTE: Releases should be done from **master** branch. 
@@ -56,7 +58,26 @@ git commit -m 'message...' pom.xml
 git push origin master
 ```
 
-# Create relase on github
+# Create distribution and check
+
+Run this command to make the distribution which creates a modified **README.md** along with the **jar** and CloudFormation json file.
+
+```Bash
+make dist
+```
+
+Check the **dist/** directory and make sure versions are set properly in **README.md** and in **json** file.
+
+# Upload CloudFormation template and update README.md 
+
+Run this command which commits the changes in **dist/README.md** to the current working branch and uploads via
+[S3][s3] the cloudformation template. 
+
+```Bash
+make release
+```
+
+# Create release on github
 
 * Go to https://github.com/crbs/probabilitymapviewer/releases
 
