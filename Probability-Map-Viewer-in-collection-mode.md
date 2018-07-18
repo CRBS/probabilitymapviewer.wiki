@@ -4,6 +4,10 @@
 [imod]: http://bio3d.colorado.edu/imod/download.html
 [wget]: https://en.wikipedia.org/wiki/Wget
 [dm4]: http://www.er-c.org/cbb/info/dmformat/
+[chrome]: https://www.google.com/chrome/browser/desktop/
+[centos]: https://www.centos.org/
+[cloudformation]: https://aws.amazon.com/cloudformation
+[ssh]: https://en.wikipedia.org/wiki/Secure_Shell
 
 This page contains instructions on running Probability Map Viewer in collection mode where the images are pre-tiled.  
 
