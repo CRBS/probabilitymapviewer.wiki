@@ -78,8 +78,9 @@ with the highest **###**
 
 ### Step 4) View Probability Map Viewer in browser
 
-Launch browser and go to: [http://localhost:8080](http://localhost:8080) (replace localhost with PUBLIC_IP_ADDRESS if using [AWS CloudFormation][cloudformation] to run Probability Map Viewer)
-which should bring a page that looks like the following screenshot where the "layer" cake in the upper left corner has been clicked on showing the base image radio button and Threshold which is a probability map generator that was added via the **--custom** flag:
+Launch browser and go to: [http://localhost:8080](http://localhost:8080) which should bring a page that looks like the following screenshot where the "layer" cake in the upper left corner has been clicked on showing the base image radio button and Threshold which is a probability map generator that was added via the **--custom** flag:
+
+**NOTE:** Replace localhost with PUBLIC_IP_ADDRESS if using [AWS CloudFormation][cloudformation] to run Probability Map Viewer
 
 ![Initial collection mode](images/initialcollectionmode.png)
 
