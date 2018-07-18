@@ -119,6 +119,7 @@ Note the ip address circled in red. This will appear and be available once the [
 ## Step 10 Connecting to server and running Probability Map Viewer
 
 [Demorun 1 Probability Map Viewer in single image analysis mode](Probability-Map-Viewer-in-single-image-analysis-mode)
+
 [Demorun 2 Probability Map Viewer in collection mode](Probability-Map-Viewer-in-collection-mode)
 
 ## Shutting down CloudFormation stack
