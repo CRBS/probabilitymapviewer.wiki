@@ -5,6 +5,7 @@
 [chrome]: https://www.google.com/chrome/browser/desktop/
 [centos]: https://www.centos.org/
 [cloudformation]: https://aws.amazon.com/cloudformation
+[ssh]: https://en.wikipedia.org/wiki/Secure_Shell
 
 This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs probability map generation on a single tiled image using Image Magick convert utility to threshold the image.
 
@@ -27,6 +28,10 @@ The following is required to run Probability Map Viewer locally
 [Launch Probability Map Viewer via AWS CloudFormation](Launch-Probability-Map-Viewer-via-AWS-CloudFormation)
 
 Once the [CloudFormation][cloudformation] template is complete just [ssh][ssh] into the machine and continue with **Step 2**
+
+```Bash
+ssh ubuntu@PUBLIC_IP_ADDRESS
+```
 
 ### Step 2) Tile image
 
