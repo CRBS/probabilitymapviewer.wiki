@@ -22,7 +22,7 @@ The following is required to run Probability Map Viewer locally
 **To Download:**
 [Instructions can be found here](Download-Probability-Map-Viewer)
 
-### Step 1 Alternate) OR Run via AWS CloudFormation
+### Step 1a) Alternate - Run via AWS CloudFormation
 
 [Launch Probability Map Viewer via AWS CloudFormation](Launch-Probability-Map-Viewer-via-AWS-CloudFormation)
 
