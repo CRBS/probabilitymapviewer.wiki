@@ -85,6 +85,6 @@ make release
 
 * Attach **target/probabilitymapviewer-\<TAG NAME\>-jar-with-dependencies.jar** file to the release and save changes
 
-* Attach **dist/probabiltymapviewer-<TAG NAME>_basic_cloudformation.json file to the release and save changes
+* Attach **dist/probabiltymapviewer-\<TAG NAME\>_basic_cloudformation.json file to the release and save changes
 
 * When satisified click **Publish Release**
