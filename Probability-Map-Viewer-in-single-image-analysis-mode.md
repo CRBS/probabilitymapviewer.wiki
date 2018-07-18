@@ -8,7 +8,9 @@
 
 This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs probability map generation on a single tiled image using Image Magick convert utility to threshold the image.
 
-### Requirements to run this tutorial
+### Step 1) Download Probability Map Viewer
+
+The following is required to run Probability Map Viewer locally
 
 * Centos 6+, Ubuntu 12+, and most other linux distributions should work
 * [Java][java] 8+ **(jdk to build)**
@@ -17,18 +19,12 @@ This page provides a tutorial on running Probability Map Viewer in single image 
 * Web browser. This tutorial was tested on [Chrome][chrome] 52 on [Centos 7.2][centos].
 * [Wget][wget]
 
-#### OR
+**To Download:**
+[Instructions can be found here](Download-Probability-Map-Viewer)
 
-One can launch via [AWS CloudFormation][cloudformation] by following instructions here:
+### Step 1 Alternate) OR Run via AWS CloudFormation
 
 [Launch Probability Map Viewer via AWS CloudFormation](Launch-Probability-Map-Viewer-via-AWS-CloudFormation)
-
-
-
-
-### Step 1) Download Probability Map Viewer
-
-[Instructions can be found here](Download-Probability-Map-Viewer)
 
 ### Step 2) Tile image
 
