@@ -4,6 +4,7 @@
 [wget]: https://en.wikipedia.org/wiki/Wget
 [chrome]: https://www.google.com/chrome/browser/desktop/
 [centos]: https://www.centos.org/
+[cloudformation]: https://aws.amazon.com/cloudformation
 
 This page provides a tutorial on running Probability Map Viewer in single image analysis mode which just performs probability map generation on a single tiled image using Image Magick convert utility to threshold the image.
 
@@ -15,6 +16,14 @@ This page provides a tutorial on running Probability Map Viewer in single image 
 * Internet connection
 * Web browser. This tutorial was tested on [Chrome][chrome] 52 on [Centos 7.2][centos].
 * [Wget][wget]
+
+#### OR
+
+One can launch via [AWS CloudFormation][cloudformation] by following instructions here:
+
+[Launch Probability Map Viewer via AWS CloudFormation](Launch-Probability-Map-Viewer-via-AWS-CloudFormation)
+
+
 
 
 ### Step 1) Download Probability Map Viewer
