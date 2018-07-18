@@ -83,7 +83,7 @@ make release
 
 * **Draft** a new release setting the **tag** to the version just created off of the master branch. 
 
-* Attach **target/probabilitymapviewer-<TAG NAME>-jar-with-dependencies.jar** file to the release and save changes
+* Attach **target/probabilitymapviewer-\<TAG NAME\>-jar-with-dependencies.jar** file to the release and save changes
 
 * Attach **dist/probabiltymapviewer-<TAG NAME>_basic_cloudformation.json file to the release and save changes
 
