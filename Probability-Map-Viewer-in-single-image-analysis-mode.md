@@ -54,7 +54,7 @@ chmod a+x myprobmapgenerator.sh
 ### Step 4) Launch Probability Map Viewer
 
 ```Bash
-java -jar probabilitymapviewer-3.0.1rc3-jar-with-dependencies.jar --inputimage ./tiles --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --custom Threshold,red,./myprobmapgenerator.sh,52%
+java -jar probabilitymapviewer-3.0.1-jar-with-dependencies.jar --inputimage ./tiles --disableanalyzingtile --imageheight 4000 --imagewidth 5500 --cores 1 --custom Threshold,red,./myprobmapgenerator.sh,52%
 ```
 **Things to note about above command:**
 
