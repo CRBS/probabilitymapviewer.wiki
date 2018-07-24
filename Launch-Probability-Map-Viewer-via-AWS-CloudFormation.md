@@ -30,7 +30,7 @@ This page describes steps to run Probability Map Viewer via an [AWS][aws] [EC2][
 
 **Link below will launch in Oregon Region:**
 
-[![Launch Probability Map Viewer AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=probabilitymapviewer-stack-3-0-1rc3&templateURL=https://s3-us-west-2.amazonaws.com/probabilitymapviewer-releases/3.0.1rc3/probabilitymapviewer_3.0.1rc3_basic_cloudformation.json)
+[![Launch Probability Map Viewer AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=probabilitymapviewer-stack-3-0-1&templateURL=https://s3-us-west-2.amazonaws.com/probabilitymapviewer-releases/3.0.1/probabilitymapviewer_3.0.1_basic_cloudformation.json)
 
 **WARNING: Running the above CloudFormation stack will result in EC2 charges**
 
