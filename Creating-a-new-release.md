@@ -27,6 +27,11 @@ Run **make updateversion** (which runs mvn versions:set) and when prompted set n
 
 ```Bash
 mvn versions:set
+```
+
+**Output:**
+
+```Bash
 [INFO] Scanning for projects...
 [INFO]                                                                         
 [INFO] ------------------------------------------------------------------------
